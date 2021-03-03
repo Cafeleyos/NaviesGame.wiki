@@ -16,4 +16,4 @@
 
  
 Finalmente, se agregó lo necesario para realizar los métodos y atributos mencionados al diagrama de clases. A continuación el resultado. 
-![Diagrama de clases (4)](https://user-images.githubusercontent.com/72894018/108646604-786f5780-7484-11eb-8c25-7d104d4ad5a1.png)
+![Diagrama de clases](https://user-images.githubusercontent.com/72894018/109869385-c6c7e780-7c36-11eb-8865-769d024918b7.png)
