@@ -6,7 +6,7 @@
 
 ***
 
-### Posteriormente se procedió a agregar 3 atributos requeridos (ver diagrama de clases al final de la página) y 2 métodos (alias() y disponibilidadEnPortaAviones()) que se caracterizan a continuación: 
+### Posteriormente se procedió a agregar 3 atributos requeridos y 9 métodos que se caracterizan a continuación: 
 
 
 ![alias()](https://user-images.githubusercontent.com/72894018/108646602-773e2a80-7484-11eb-94b2-229d9a8018f0.png)
