@@ -56,7 +56,7 @@
 ![itsAGoodAttack](https://user-images.githubusercontent.com/72894018/109909202-ad915c00-7c73-11eb-9823-4991fa5f1bfb.png)
 
 
-`availabiltyOnAircraftCarriers(int latitude, int longitude)`
+`availabiltyOnAircraftCarriers()`
 
 
 
