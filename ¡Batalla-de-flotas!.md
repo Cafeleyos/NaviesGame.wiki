@@ -59,7 +59,9 @@
 `availabiltyOnAircraftCarriers(int latitude, int longitude)`
 
 
-![disponibilidadEnPortaAviones()](https://user-images.githubusercontent.com/72894018/108646605-786f5780-7484-11eb-9aa1-00ed296e67d4.png)
+
+![availabilityOnAircraftCarriers](https://user-images.githubusercontent.com/72894018/109910063-4bd1f180-7c75-11eb-817c-538ad522c6cd.png)
+
 
  
 Finalmente, se agregó lo necesario para realizar los métodos y atributos mencionados al diagrama de clases. A continuación el resultado. 
